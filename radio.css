@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, #68EACC 0%, #497BE8 100%);
+}
+
+.card{
+    max-width: 350px;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+.card .title{
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.card .content{
+    margin-top: 20px;
+}
+
+.card label.box{
+    background-color: #ddd;
+    display: flex;
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 5px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#one:checked ~ label.first,#two:checked ~ label.second,#three:checked ~ label.third{
+    border-color: #8E49E8;
+    background-color: #D5BBF7;
+}
+
+.card label.box:hover{
+    background-color: #D5BBF7;
+}
+
+.card label.box .course{
+    display: flex;
+    width: 100%;
+    align-items: center;
+
+}
+
+.card label.box .circle{
+    height: 22px;
+    width: 22px;
+    background-color: #ccc;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 5px solid transparent;
+    display: inline-block;
+    transition: all 0.25s ease;
+    box-shadow: inset -4px -4px 10px rgba(0,0,0,0.2);
+                
+}
+
+#one:checked ~ label.first .circle,#two:checked ~ label.second .circle,#three:checked ~ label.third .circle{
+    border-color: #8E49E8;
+    background-color: #fff;
+}
+
+.card input[type="radio"]{
+    display: none;
+}
